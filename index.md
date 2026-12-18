@@ -6,7 +6,7 @@ title: Joseph Liang
 <div class="portfolio">
   <section class="hero">
     <div>
-      <span class="eyebrow">Project Leadership • Data Science • Research </span>
+      <span class="eyebrow">Scientific Quality • Medical Communications • Project Leadership</span>
       <h1>Joseph Liang</h1>
       <p class="lead">
         Impact-driven project leader and data scientist with 5+ years of experience delivering complex, cross-functional initiatives from start to finish and using data to inform every step.
@@ -19,15 +19,33 @@ title: Joseph Liang
         <a class="button secondary" href="https://github.com/JosephLiangUBC">GitHub</a>
         <a class="button secondary" href="https://www.linkedin.com/in/joseph-liang-ubc/">LinkedIn</a>
       </div>
-      <div class="tag-row">
-        <span class="tag">Project Management</span>
-        <span class="tag">Project Delivery</span>
-        <span class="tag">Cross-functional Collaboration</span>
-        <span class="tag">Data Science</span>
-        <span class="tag">Python</span>
-        <span class="tag">SQL</span>
-        <span class="tag">Machine Learning</span>
-        <span class="tag">Dashboards</span>
+      <div class="tag-groups">
+        <div class="tag-group">
+          <span class="tag-group-label">Scientific Quality</span>
+          <div class="tag-row">
+            <span class="tag">Source Verification</span>
+            <span class="tag">Data Visualization</span>
+            <span class="tag">GraphPad Prism</span>
+          </div>
+        </div>
+        <div class="tag-group">
+          <span class="tag-group-label">Project Leadership</span>
+          <div class="tag-row">
+            <span class="tag">Project Management</span>
+            <span class="tag">Project Delivery</span>
+            <span class="tag">Cross-functional Collaboration</span>
+          </div>
+        </div>
+        <div class="tag-group">
+          <span class="tag-group-label">Data &amp; Analytics</span>
+          <div class="tag-row">
+            <span class="tag">Data Science</span>
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Dashboards</span>
+          </div>
+        </div>
       </div>
     </div>
     <aside class="hero-card">
@@ -35,7 +53,7 @@ title: Joseph Liang
         <img src="/assets/img/profile-head.png" alt="Joseph Liang portrait">
         <div>
           <strong>UBC Neuroscience PhD</strong><br>
-          <span>Project Leader, Data Scientist, Researcher</span>
+          <span>Scientific Quality Editor, Project Leader, Researcher</span>
         </div>
       </div>
       <p>
@@ -90,8 +108,25 @@ title: Joseph Liang
       <article class="project-card">
         <div class="project-top">
           <div>
+            <h3>Scientific Quality and Medical Communications</h3>
+            <div class="meta">Red Nucleus • Scientific Quality Editor • September 2026 to present</div>
+          </div>
+        </div>
+        <div class="project-copy">
+          <ul>
+            <li>Review manuscripts, congress posters, and client materials across therapeutic areas including oncology, dermatology, and rare genetic diseases.</li>
+            <li>Check every claim, figure, and reference against its source so that what reaches clinicians and regulators is accurate, defensible, and clear.</li>
+            <li>Turn dense clinical and medical datasets into visualizations that make the key finding obvious at a glance.</li>
+            <li>Bring a researcher's skepticism and an analyst's toolkit to scientific quality review.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <div>
             <h3>Research Delivery</h3>
-            <div class="meta">UBC • Postdoctoral Researcher • 2026 to present</div>
+            <div class="meta">UBC • Postdoctoral Researcher • December 2025 to December 2026</div>
           </div>
         </div>
         <div class="project-copy">
@@ -273,6 +308,7 @@ title: Joseph Liang
       <div class="about-callout">
         <h3>Current and recent roles</h3>
         <ul class="about-list">
+          <li>Scientific Quality Editor, Red Nucleus</li>
           <li>Postdoctoral Researcher, University of British Columbia</li>
           <li>Doctoral Researcher, University of British Columbia</li>
           <li>Data Scientist, Lieta Research Financial Group</li>
@@ -302,9 +338,9 @@ title: Joseph Liang
 
   <section class="section">
     <span class="section-label">Contact</span>
-    <h2>Open to project management and data science opportunities</h2>
+    <h2>Get in touch</h2>
     <p>
-      I am especially interested in roles where structured execution, stakeholder communication and analytical depth all matter, particularly in tech, biotech, healthcare, and research-driven organizations.
+      I am always happy to connect with people working across scientific communications, data science, biotech, healthcare, and research. Feel free to reach out.
     </p>
     <div class="button-row">
       <a class="button primary" href="mailto:joseph90003@gmail.com">joseph90003@gmail.com</a>
