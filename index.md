@@ -9,10 +9,10 @@ title: Joseph Liang
       <span class="eyebrow">Scientific Quality • Medical Communications • Project Leadership</span>
       <h1>Joseph Liang</h1>
       <p class="lead">
-        Impact-driven project leader and data scientist with 5+ years of experience delivering complex, cross-functional initiatives from start to finish and using data to inform every step.
+        PhD-trained medical communications professional with a data-forward approach and 5+ years of experience leading complex projects from start to finish.
       </p>
       <p>
-        With a PhD in Neuroscience and hands-on experience leading multidisciplinary teams, I work at the intersection of rigorous analysis and practical execution across tech, biotech, healthcare, and research-driven environments.
+        As a Scientific Quality Editor at Red Nucleus, I verify manuscripts, posters, and client materials in oncology, dermatology and rare genetic diseases, and turn dense clinical datasets into visualizations that make the key finding obvious at a glance. My background includes neuroscience research, leading multidisciplinary teams of up to 5, and delivering multi-year research and data projects for academic and biotech stakeholders.
       </p>
       <div class="button-row">
         <a class="button primary" href="mailto:joseph90003@gmail.com">Contact Me</a>
