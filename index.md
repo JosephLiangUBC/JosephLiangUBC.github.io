@@ -57,7 +57,7 @@ title: Joseph Liang
         </div>
       </div>
       <p>
-        I bring a team-centered delivery mindset to project management and a scientific rigor to data science. My work spans project leadership, data analysis, dashboard development, database design, machine learning and technical communication for both specialist and non-specialist audiences.
+        I bring scientific rigor to medical communications and a team-centered delivery mindset to project management. My work spans scientific editing, source verification, data visualization, project leadership, and dashboard development, with a focus on communicating complex findings clearly to both specialist and non-specialist audiences.
       </p>
       <div class="metrics">
         <div class="metric">
