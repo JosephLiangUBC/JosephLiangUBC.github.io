@@ -12,7 +12,7 @@ title: Joseph Liang
         PhD-trained medical communications professional with a data-forward approach and 5+ years of experience leading complex projects from start to finish.
       </p>
       <p>
-        As a Scientific Quality Editor at Red Nucleus, I verify manuscripts, posters, and client materials in oncology, dermatology and rare genetic diseases, and turn dense clinical datasets into visualizations that make the key finding obvious at a glance. My background includes neuroscience research, leading multidisciplinary teams of up to 5, and delivering multi-year research and data projects for academic and biotech stakeholders.
+        As a Scientific Quality Editor at Red Nucleus, I verify manuscripts, posters, and client materials in oncology, dermatology and rare genetic diseases, and turn dense clinical datasets into visualizations that make the key finding obvious at a glance. My background includes neuroscience research, leading multidisciplinary teams, and delivering multi-year research and data projects for academic and biotech stakeholders.
       </p>
       <div class="button-row">
         <a class="button primary" href="mailto:joseph90003@gmail.com">Contact Me</a>
